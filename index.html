@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body style="background-color: rgb(202, 165, 237)">
+    <nav>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <h1 style="color: white">Rubrik</h1>
+    <p>Textstycke</p>
+    <a href="https://nackademin.se/">Länk till Nackademin</a>
+    <h2 style="color: white">Detta är en underrubrik</h2>
+    <p>Textstycke 2</p>
+    <h3 style="color: white">Detta är en h3- Rubrik</h3>
+    <img
+      src="Photo16_18f.jpg"
+      alt="En svartvit bild på mig med berg i bakgrunden"
+    />
+    <p>Detta är en bild på mig från en hike i L.A.</p>
+    <ol>
+      <h4 style="color: white">Detta är en ordnad lista</h4>
+      <li>Urth cafe</li>
+      <li>Erewhon</li>
+      <li>Runyon</li>
+      <li>Downtown</li>
+      <li>Donut friend</li>
+    </ol>
+    <ul>
+      <h5 style="color: white">Detta är en oordnad lista</h5>
+      <li>Urth cafe</li>
+      <li>Erewhon</li>
+      <li>Runyon</li>
+      <li>Downtown</li>
+      <li>Donut friend</li>
+    </ul>
+    <h6 style="color: white">Detta är ett formulär</h6>
+    <form action="/contact" method="post">
+      <div>
+        <label for="name">Namn:</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+      <div>
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email" required />
+      </div>
+      <div>
+        <label for="age">Ålder:</label>
+        <input type="number" id="age" name="age" min="0" max="120" />
+        <div>
+          <label for="gender">Kön:</label>
+          <input type="radio" id="male" name="gender" value="male" />
+          <label for="male">Man</label>
+          <input type="radio" id="female" name="gender" value="female" />
+          <label for="female">Kvinna</label>
+        </div>
+
+        <div>
+          <label for="interests">Intressen:</label>
+          <input type="checkbox" id="sport" name="interests" value="sport" />
+          <label for="sport">Sport</label>
+          <input type="checkbox" id="music" name="interests" value="music" />
+          <label for="music">Musik</label>
+        </div>
+
+        <div>
+          <label for="country">Land:</label>
+          <select id="country" name="country">
+            <option value="">Välj land</option>
+            <option value="se">Sverige</option>
+            <option value="no">Norge</option>
+            <option value="dk">Danmark</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="message">Meddelande:</label>
+          <textarea id="message" name="message" rows="4" cols="50"></textarea>
+        </div>
+
+        <input type="submit" value="Skicka" />
+      </div>
+    </form>
+    <table border="1">
+      <caption>
+        Tabell
+      </caption>
+      <thead>
+        <tr>
+          <th>Månad</th>
+          <th>Lön</th>
+          <th>Spar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Januari</td>
+          <td>20 000</td>
+          <td>5000</td>
+        </tr>
+        <tr>
+          <td>Februari</td>
+          <td>25 000</td>
+          <td>10 000</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td><strong>Totalt</strong></td>
+          <td><strong>2200</strong></td>
+          <td><strong>1100</strong></td>
+        </tr>
+      </tfoot>
+    </table>
+    <a href="https://www.linkedin.com/in/filippa-norell-874608291/"
+      >Detta är en länk till min Linkedin</a
+    >
+    <a href="https://www.instagram.com/">Detta är en länk till min Instagram</a>
+    <a href="https://github.com/filippanorell"
+      >Detta är en länk till min github</a
+    >
+    <iframe
+      src="https://www.youtube.com/watch?v=_PMZqQi6FrI"
+      width="560"
+      height="315"
+    ></iframe>
+  </body>
+</html>
